@@ -6,44 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:UK Dividends
 X-WR-CALDESC:UK and US dividend ex-dividend and payment dates
 BEGIN:VEVENT
-UID:BTRW-EX-DIVIDEND-20261008@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-SUMMARY:BTRW — Barratt Redrow — EX-DIVIDEND — 1p
-DESCRIPTION:Barratt Redrow (BTRW)\nMarket: https://dividendregistry.com/dividends/BTRW/\nDividend: 1p\nType: Final dividend\nEx-dividend date: 08 Oct 2026\nPayment date: 13 Nov 2026\nSource: https://dividendregistry.com/dividends/BTRW/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:BTRW-PAYMENT-20261113@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:BTRW — Barratt Redrow — PAYMENT — 1p
-DESCRIPTION:Barratt Redrow (BTRW)\nDividend: 1p\nType: Final dividend\nPayment date: 13 Nov 2026\nEx-dividend date: 08 Oct 2026\nSource: https://dividendregistry.com/dividends/BTRW/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:TW-EX-DIVIDEND-20261008@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-SUMMARY:TW — Taylor Wimpey — EX-DIVIDEND — 1.2p
-DESCRIPTION:Taylor Wimpey (TW)\nMarket: https://dividendregistry.com/dividends/TW/\nDividend: 1.2p\nType: Interim dividend\nEx-dividend date: 08 Oct 2026\nPayment date: 13 Nov 2026\nSource: https://dividendregistry.com/dividends/TW/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:TW-PAYMENT-20261113@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:TW — Taylor Wimpey — PAYMENT — 1.2p
-DESCRIPTION:Taylor Wimpey (TW)\nDividend: 1.2p\nType: Interim dividend\nPayment date: 13 Nov 2026\nEx-dividend date: 08 Oct 2026\nSource: https://dividendregistry.com/dividends/TW/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:BA-EX-DIVIDEND-20261022@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
+DTSTAMP:20261215T010627Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:BA — BAE Systems — EX-DIVIDEND — 15p
@@ -52,7 +16,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:BA-PAYMENT-20261202@uk-dividend-calendar
-DTSTAMP:20261213T210845Z
+DTSTAMP:20261215T010627Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:BA — BAE Systems — PAYMENT — 15p
